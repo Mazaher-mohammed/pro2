@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(hsl(5.45deg 100% 2.16%),hsl(5.45deg 100% 2.16%));
+    color: #ffff;
+}
+nav .container-fluid{
+    background-color: hsl(18deg 31.25% 18.82%);
+}
+
+.container-fluid a{
+   color: hsl(40.24deg 53.95% 70.2%);
+;
+}
+.container-fluid .navbar-brand{
+font-weight: bold;
+}
+.container-fluid a:hover{
+   color: hsl(40.24deg 53.95% 70.2%);
+   font-weight: bold
+;
+}
+.img-hero img{
+    width: 300px;
+}
+
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   color: hsl(40.24deg 53.95% 70.2%);
+}
+.hero button{
+     color: hsl(40.24deg 53.95% 70.2%);
+     border-radius: 10px;
+     width: 50%;
+     background-color:hsl(18deg 31.25% 18.82%);
+     font-weight: bold;
+
+}
+.img-hero {
+    margin-left: 10%;
+}
+.img-hero img{
+        border-radius: 20px;
+        width: 100%;
+
+}
+
+@media(max-width:768px){
+    .hero{
+        flex-direction: column;
+        text-align: center;
+    }
+    .img-hero{
+        width: 100%;
+        margin: auto;
+    }
+    .row {
+        display: flex;
+
+    }
+    .one{
+                flex-direction:column ;
+                gap: 10px;
+                margin-left: 25%;
+                margin-top: 19px;
+
+    }
+}
+
+
+.btn2{
+         color: hsl(40.24deg 53.95% 70.2%);
+     border-radius: 10px;
+     width: 50%;
+     background-color:hsl(18deg 31.25% 18.82%);
+     font-weight: bold;
+
+}
+.two{
+    background-image: url('a.jpg');
+    color:#cccc;
+
+}
+
+.footer{
+    color: hsl(40.24deg 53.95% 70.2%);
+    padding: 20px 0;
+    text-align: center;
+}
+.footer ul{
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+}
+.footer ul li{
+    display: inline-block;
+    margin: 0 10px;
+}
+.footer ul li a{
+    text-decoration: none;
+    color: hsl(40.24deg 53.95% 70.2%);
+}
